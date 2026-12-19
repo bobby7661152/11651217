@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>聖誕快樂｜Christmas Wish</title>
+    <meta name="description" content="溫暖聖誕節互動 3D 卡片" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="snow" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <main class="scene">
+      <header class="masthead">
+        <a class="brand" href="#" aria-label="回到首頁">
+          <span class="brand-mark">M</span>
+          <span>Merry &amp; Bright</span>
+        </a>
+        <div class="edition">2026 EDITION · No. 12</div>
+      </header>
+
+      <section class="card-wrap" aria-label="聖誕互動卡片">
+        <article class="christmas-card" id="christmasCard">
+          <div class="card-glow"></div>
+
+          <div class="frame">
+            <div class="corner corner-tl"></div>
+            <div class="corner corner-tr"></div>
+            <div class="corner corner-bl"></div>
+            <div class="corner corner-br"></div>
+
+            <div class="copy">
+              <p class="eyebrow">A SEASON OF</p>
+              <h1>Merry<br /><em>Christmas</em></h1>
+              <p class="wish">願溫暖的光與美好的祝福，<br />陪伴你度過這個冬季。</p>
+            </div>
+
+            <div class="illustration" aria-hidden="true">
+              <div class="moon"></div>
+              <div class="star star-1">✦</div>
+              <div class="star star-2">✦</div>
+              <div class="star star-3">✦</div>
+
+              <div class="hills hill-back"></div>
+              <div class="hills hill-front"></div>
+
+              <div class="tree tree-back-left">
+                <span></span><span></span><span></span><i></i>
+              </div>
+              <div class="tree tree-back-right">
+                <span></span><span></span><span></span><i></i>
+              </div>
+              <div class="tree tree-main">
+                <span></span><span></span><span></span><i></i>
+                <b class="ornament ornament-1"></b>
+                <b class="ornament ornament-2"></b>
+                <b class="ornament ornament-3"></b>
+                <b class="ornament ornament-4"></b>
+              </div>
+
+              <div class="snow-house">
+                <div class="roof"></div>
+                <div class="house">
+                  <div class="chimney"></div>
+                  <div class="window"></div>
+                  <div class="door"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="signature">
+              <span>With warmth,</span>
+              <strong>Your beloved</strong>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <footer>
+        <button class="sound-toggle" id="soundToggle" type="button" aria-label="播放背景音樂" aria-pressed="false">
+          <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="sound-label">Silent Night</span>
+        </button>
+        <p>Move the card gently</p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
